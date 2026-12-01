@@ -2,7 +2,7 @@
 
 Comparison of nine classifiers and hybrid voting ensembles for predicting heart disease on the Cleveland dataset, following:
 
-> S. Mohan, C. Thirumalai and G. Srivastava, "Effective Heart Disease Prediction Using Hybrid Machine Learning Techniques", *IEEE Access*, 7, 81542 to 81554 (2019). [Paper](https://ieeexplore.ieee.org/document/8740989)
+> S. Mohan, C. Thirumalai and G. Srivastava, "Effective Heart Disease Prediction Using Hybrid Machine Learning Techniques", *IEEE Access*, vol. 7 (2019). [Paper](https://ieeexplore.ieee.org/document/8740989)
 
 ## Data and Preprocessing
 
