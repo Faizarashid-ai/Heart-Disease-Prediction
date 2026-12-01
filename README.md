@@ -1,5 +1,10 @@
 # Heart Disease Prediction with Hybrid Machine Learning
 
+<a href="https://faizarashid-ai.github.io/Heart-Disease-Prediction/"><img src="assets/page_preview.png" alt="Preview of the interactive project page. Click to open it." width="100%"></a>
+
+**[Open the interactive project page](https://faizarashid-ai.github.io/Heart-Disease-Prediction/)** with the 3D results chart and a step-by-step view of how it works.
+
+
 Comparison of nine classifiers and hybrid voting ensembles for predicting heart disease on the Cleveland dataset, following:
 
 > S. Mohan, C. Thirumalai and G. Srivastava, "Effective Heart Disease Prediction Using Hybrid Machine Learning Techniques", *IEEE Access*, vol. 7 (2019). [Paper](https://ieeexplore.ieee.org/document/8740989)
